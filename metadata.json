@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Discord Bot Hub",
+  "description": "Production-ready Discord bot built with discord.js v14 featuring rich embed lead dispatching and live telemetry UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
